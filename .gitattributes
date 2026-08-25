@@ -1,2 +1,2 @@
-*.rb linguist-language=Ruby
+*.rb linguist-detectable=true linguist-language=Ruby
 README.md linguist-documentation
